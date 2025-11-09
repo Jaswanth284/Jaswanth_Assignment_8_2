@@ -1,0 +1,29 @@
+id,parent
+Programming Languages,
+Paradigm,Programming Languages
+Procedural,Paradigm
+Object-Oriented,Paradigm
+Functional,Paradigm
+Scripting,Paradigm
+C Family,Procedural
+Fortran Family,Procedural
+Java Family,Object-Oriented
+C# Family,Object-Oriented
+ML Family,Functional
+Lisp Family,Functional
+Web Scripting,Scripting
+System Scripting,Scripting
+C,C Family
+C++,C Family
+Fortran,Fortran Family
+Java,Java Family
+Kotlin,Java Family
+C#,C# Family
+F#,ML Family
+OCaml,ML Family
+Common Lisp,Lisp Family
+Scheme,Lisp Family
+JavaScript,Web Scripting
+TypeScript,Web Scripting
+Python,System Scripting
+Ruby,System Scripting
